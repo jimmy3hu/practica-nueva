@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-MicroserviciosChJApplication<MicroserviciosChJ>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.demo.MicroserviciosChJApplication",
+            "projectName": "MicroserviciosChJ",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
